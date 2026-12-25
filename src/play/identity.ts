@@ -1,0 +1,10 @@
+export const GAME_NAME = "Gentle Climb";
+export const TAGLINE = "Climb past the hostel roofs before the flood reaches you.";
+export const PLACE = "Hostel row · Rainy season";
+export const HOW = ["The courier bounces on every roof. Drag, or hold Left and Right, to steer. The edges wrap.","Grab parcels in a row for bigger points. Blue springs launch you high; cracked roofs break.","The flood rises faster the higher you climb. Falling into it ends the run."];
+export const SUBJECT = "Campus courier";
+export const SUBJECT_LABEL = "Climber name";
+export const GAME_ID: string = "platform-hop";
+export const LEVELS = false;
+export const PAUSE_TITLE = "Paused";
+export const POWER_UPS = [];
